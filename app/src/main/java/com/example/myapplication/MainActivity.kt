@@ -26,7 +26,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun sendToServer(input: String, callback: (String) -> Unit) {
-        val url = "http://127.0.0.1:5000/random" // Для эмулятора Android Studio, иначе IP сервера
+        val url = "http://192.168.0.10:5000/random" // Для эмулятора Android Studio, иначе IP сервера
         val formBody = FormBody.Builder()
             .add("text", input)
             .build()
